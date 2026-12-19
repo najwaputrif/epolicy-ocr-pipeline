@@ -1,0 +1,1896 @@
+[
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C04",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-02-01",
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Endorsement EN-001 berlaku mulai 1 Februari 2026 dan mengganti hanya batas manfaat tahunan pada C04 menjadi Rp600.000.000 per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C07",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C07",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Pernyataan ini tidak menghapus pengecualian pada C08.",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C03",
+    "target_clause_id": "C09",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Jika premi belum diterima pada akhir masa tersebut, pertanggungan berakhir sesuai C09.",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "batas manfaat dapat diubah melalui endorsement C12.",
+    "needs_review": false,
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "policy_number": "DEMO-EP-001"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C04",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-02-01",
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Endorsement EN-002 berlaku mulai 1 Februari 2026 dan mengganti hanya batas manfaat tahunan pada C04 menjadi Rp400.000.000 per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C07",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C07",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Pernyataan ini tidak menghapus pengecualian pada C08.",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C03",
+    "target_clause_id": "C09",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Jika premi belum diterima pada akhir masa tersebut, pertanggungan berakhir sesuai C09.",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "batas manfaat dapat diubah melalui endorsement C12.",
+    "needs_review": false,
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "policy_number": "DEMO-EP-002"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C04",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-02-01",
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Endorsement EN-003 berlaku mulai 1 Februari 2026 dan mengganti hanya batas manfaat tahunan pada C04 menjadi Rp800.000.000 per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C07",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Manfaat tunduk pada C07 dan C08",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C07",
+    "target_clause_id": "C08",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Pernyataan ini tidak menghapus pengecualian pada C08.",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C03",
+    "target_clause_id": "C09",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Jika premi belum diterima pada akhir masa tersebut, pertanggungan berakhir sesuai C09.",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "batas manfaat dapat diubah melalui endorsement C12.",
+    "needs_review": false,
+    "document_hash": "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840",
+    "policy_number": "DEMO-EP-003"
+  },
+  {
+    "source_clause_id": "C16",
+    "target_clause_id": "C04(a)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-07-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Hanya batas tahunan C04(a) diganti menjadi Rp650.000.000 per Tertanggung per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C17",
+    "target_clause_id": "C16",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Batas tahunan dalam E1 diganti menjadi Rp800.000.000 per Tertanggung per Tahun Polis",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C17",
+    "target_clause_id": "C04(b)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "room_limit_idr_per_day"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "sublimit kamar C04(b) menjadi Rp2.000.000 per hari.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C15",
+    "target_clause_id": "C18",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Urutan prioritas jenis dokumen mengikuti C18.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C15",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Bahasa tetap mengikuti C15.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C03",
+    "target_clause_id": "C13",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Sesudah grace period berakhir, gunakan C13",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui C16 dan C17.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui C16 dan C17.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C05",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit C04, lalu pengurangan penanggung lain pada C12.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C05",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit C04, lalu pengurangan penanggung lain pada C12.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C08",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Kecelakaan pada C07 hanya mengecualikan masa tunggu yang disebutkan di sana.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C11",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap C04 dan tidak dikenai C05.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C11",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap C04 dan tidak dikenai C05.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit C04 dan sebelum deductible C05.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit C04 dan sebelum deductible C05.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai rider pada C11 tidak dikurangkan karena bukan reimbursement biaya yang sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C13",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Masa tunggu umum dan penyakit khusus pada C07 dimulai ulang sejak pemulihan.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C08",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "policy_number": "DEMO-EP-004"
+  },
+  {
+    "source_clause_id": "A16",
+    "target_clause_id": "A04(a)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-07-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Hanya batas tahunan A04(a) diganti menjadi Rp450.000.000 per Tertanggung per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A17",
+    "target_clause_id": "A16",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Batas tahunan dalam E1 diganti menjadi Rp600.000.000 per Tertanggung per Tahun Polis",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A17",
+    "target_clause_id": "A04(b)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "room_limit_idr_per_day"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "sublimit kamar A04(b) menjadi Rp1.250.000 per hari.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A15",
+    "target_clause_id": "A18",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Urutan prioritas jenis dokumen mengikuti A18.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A15",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Bahasa tetap mengikuti A15.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A03",
+    "target_clause_id": "A13",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Sesudah grace period berakhir, gunakan A13",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A04",
+    "target_clause_id": "A16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui A16 dan A17.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A04",
+    "target_clause_id": "A17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui A16 dan A17.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A05",
+    "target_clause_id": "A04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit A04, lalu pengurangan penanggung lain pada A12.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A05",
+    "target_clause_id": "A12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit A04, lalu pengurangan penanggung lain pada A12.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A08",
+    "target_clause_id": "A07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Kecelakaan pada A07 hanya mengecualikan masa tunggu yang disebutkan di sana.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A11",
+    "target_clause_id": "A04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap A04 dan tidak dikenai A05.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A11",
+    "target_clause_id": "A05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap A04 dan tidak dikenai A05.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A12",
+    "target_clause_id": "A04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit A04 dan sebelum deductible A05.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A12",
+    "target_clause_id": "A05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit A04 dan sebelum deductible A05.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A12",
+    "target_clause_id": "A11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai rider pada A11 tidak dikurangkan karena bukan reimbursement biaya yang sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A13",
+    "target_clause_id": "A07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Masa tunggu umum dan penyakit khusus pada A07 dimulai ulang sejak pemulihan.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A08",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "A18",
+    "target_clause_id": "A17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca A04, A05, A07, A08, A11, A12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "policy_number": "DEMO-EP-005"
+  },
+  {
+    "source_clause_id": "K16",
+    "target_clause_id": "K04(a)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-07-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Hanya batas tahunan K04(a) diganti menjadi Rp1.200.000.000 per keluarga per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K17",
+    "target_clause_id": "K16",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Batas tahunan dalam E1 diganti menjadi Rp1.500.000.000 per keluarga per Tahun Polis",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K17",
+    "target_clause_id": "K04(b)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "room_limit_idr_per_day"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "sublimit kamar K04(b) menjadi Rp2.500.000 per hari.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K11",
+    "target_clause_id": "K04",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Nilainya berada di dalam batas tahunan K04.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K12",
+    "target_clause_id": "K11",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Rider dialisis pada K11 merupakan reimbursement dan tunduk pada koordinasi ini.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K15",
+    "target_clause_id": "K18",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Urutan prioritas jenis dokumen mengikuti K18.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K15",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Bahasa tetap mengikuti K15.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K03",
+    "target_clause_id": "K13",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Sesudah grace period berakhir, gunakan K13",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K04",
+    "target_clause_id": "K16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui K16 dan K17.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K04",
+    "target_clause_id": "K17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui K16 dan K17.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K05",
+    "target_clause_id": "K04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit K04, lalu pengurangan penanggung lain pada K12.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K05",
+    "target_clause_id": "K12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit K04, lalu pengurangan penanggung lain pada K12.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K08",
+    "target_clause_id": "K07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Kecelakaan pada K07 hanya mengecualikan masa tunggu yang disebutkan di sana.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K10",
+    "target_clause_id": "Lampiran P",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Daftar provider mengacu Lampiran P yang tidak disertakan dalam berkas ini.",
+    "needs_review": true,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K11",
+    "target_clause_id": "K05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Deductible dan co-payment K05 tetap berlaku.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K12",
+    "target_clause_id": "K04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit K04 dan sebelum deductible K05.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K12",
+    "target_clause_id": "K05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit K04 dan sebelum deductible K05.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K13",
+    "target_clause_id": "K07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Masa tunggu umum dan penyakit khusus pada K07 dimulai ulang sejak pemulihan.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K08",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "K18",
+    "target_clause_id": "K17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca K04, K05, K07, K08, K11, K12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "policy_number": "DEMO-EP-006"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S18",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Urutan prioritas jenis dokumen mengikuti S18.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S15",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Bahasa tetap mengikuti S15.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S08",
+    "target_clause_id": "S07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Kecelakaan pada S07 hanya mengecualikan masa tunggu yang disebutkan di sana.",
+    "needs_review": false,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap S04 dan tidak dikenai S05.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap S04 dan tidak dikenai S05.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Manfaat tunai rider pada S11 tidak dikurangkan karena bukan reimbursement biaya yang sama.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Masa tunggu umum dan penyakit knusus pada S07 dimulai ulang sejak pemulihan.",
+    "needs_review": false,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S04(a)",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Hanya batas tahunan S04(a) diganti menjadi Rp1.000.000.000 per Tertanggung per Tahun Polis.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S04(b)",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "sublimit kamar S04(b) menjadi Rp2.000.000 per hari.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S08",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Baca S04, S05, S07, S08, S11, S12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "S09",
+    "target_clause_id": "S12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "evidence": "Baca S04, S05, S07, S08, S11, S12, E1 dan E2 bersama-sama.",
+    "needs_review": true,
+    "document_hash": "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11",
+    "policy_number": "DEMO-EP-007"
+  },
+  {
+    "source_clause_id": "C16",
+    "target_clause_id": "C04(a)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-07-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Hanya batas tahunan C04(a) diganti menjadi Rp750.000.000 per Tertanggung per Tahun Polis.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C17",
+    "target_clause_id": "C16",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "annual_limit_idr"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Batas tahunan dalam E1 diganti menjadi Rp900.000.000 per Tertanggung per Tahun Polis",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C17",
+    "target_clause_id": "C04(b)",
+    "relation_type": "AMENDS",
+    "amended_fields": [
+      "room_limit_idr_per_day"
+    ],
+    "effective_date": "2026-09-01",
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "sublimit kamar C04(b) menjadi Rp2.000.000 per hari.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C15",
+    "relation_type": "SUBJECT_TO",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Bahasa tetap mengikuti C15.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C03",
+    "target_clause_id": "C13",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      1
+    ],
+    "evidence": "Sesudah grace period berakhir, gunakan C13",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui C16 dan C17.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C04",
+    "target_clause_id": "C17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Perubahan hanya melalui C16 dan C17.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C05",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit C04, lalu pengurangan penanggung lain pada C12.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C05",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      2
+    ],
+    "evidence": "Terapkan sublimit C04, lalu pengurangan penanggung lain pada C12.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C07",
+    "target_clause_id": "C99",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Rujukan manfaat tambahan: C99.",
+    "needs_review": true,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C08",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      3
+    ],
+    "evidence": "Kecelakaan pada C07 hanya mengecualikan masa tunggu yang disebutkan di sana.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C11",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap C04 dan tidak dikenai C05.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C11",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai ini berada di luar batas rawat inap C04 dan tidak dikenai C05.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit C04 dan sebelum deductible C05.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Untuk biaya reimbursement yang sama, kurangi pembayaran aktual dari penanggung lain setelah sublimit C04 dan sebelum deductible C05.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C12",
+    "target_clause_id": "C11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      4
+    ],
+    "evidence": "Manfaat tunai rider pada C11 tidak dikurangkan karena bukan reimbursement biaya yang sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C13",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Masa tunggu umum dan penyakit khusus pada C07 dimulai ulang sejak pemulihan.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C15",
+    "target_clause_id": "C18",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      5
+    ],
+    "evidence": "Prioritas jenis dokumen pada C18 tidak menentukan keutamaan bahasa.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C04",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C05",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C07",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C08",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C11",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C12",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C16",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  },
+  {
+    "source_clause_id": "C18",
+    "target_clause_id": "C17",
+    "relation_type": "REFERENCES",
+    "amended_fields": [],
+    "effective_date": null,
+    "evidence_pages": [
+      6
+    ],
+    "evidence": "Baca C04, C05, C07, C08, C11, C12, E1 dan E2 bersama-sama.",
+    "needs_review": false,
+    "document_hash": "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc",
+    "policy_number": "DEMO-EP-008"
+  }
+]

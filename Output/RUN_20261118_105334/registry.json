@@ -1,0 +1,257 @@
+{
+  "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165": {
+    "filenames": [
+      "Dummy_EPolicy_01.pdf",
+      "nama_beda.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_152643",
+        "file": "Dummy_EPolicy_01.pdf",
+        "status": "SUCCESS"
+      },
+      {
+        "run_id": "RUN_20261112_153634",
+        "file": "Dummy_EPolicy_01.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "Dummy_EPolicy_01.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "nama_beda.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153848",
+        "file": "Dummy_EPolicy_01.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_01.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      }
+    ],
+    "processed_at": "2026-11-12T15:27:08.021540+07:00",
+    "cache": "/content/EPolicy/state/cache/8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165_21393892.json",
+    "status": "SUCCESS",
+    "policy_number": "DEMO-EP-001",
+    "active": true
+  },
+  "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233": {
+    "filenames": [
+      "Dummy_EPolicy_02.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_152643",
+        "file": "Dummy_EPolicy_02.pdf",
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "run_id": "RUN_20261112_153634",
+        "file": "Dummy_EPolicy_02.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "Dummy_EPolicy_02.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153848",
+        "file": "Dummy_EPolicy_02.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_02.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      }
+    ],
+    "processed_at": "2026-11-12T15:27:32.693703+07:00",
+    "cache": "/content/EPolicy/state/cache/e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-002",
+    "active": true
+  },
+  "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88": {
+    "filenames": [
+      "Dummy_EPolicy_04.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_152643",
+        "file": "Dummy_EPolicy_04.pdf",
+        "status": "SUCCESS"
+      },
+      {
+        "run_id": "RUN_20261112_153634",
+        "file": "Dummy_EPolicy_04.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "Dummy_EPolicy_04.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153848",
+        "file": "Dummy_EPolicy_04.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_04.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      }
+    ],
+    "processed_at": "2026-11-12T15:28:17.180090+07:00",
+    "cache": "/content/EPolicy/state/cache/104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88_21393892.json",
+    "status": "SUCCESS",
+    "policy_number": "DEMO-EP-004",
+    "active": true
+  },
+  "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef": {
+    "filenames": [
+      "Dummy_EPolicy_05.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_152643",
+        "file": "Dummy_EPolicy_05.pdf",
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "run_id": "RUN_20261112_153634",
+        "file": "Dummy_EPolicy_05.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "Dummy_EPolicy_05.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153848",
+        "file": "Dummy_EPolicy_05.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_05.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      }
+    ],
+    "processed_at": "2026-11-12T15:29:00.008177+07:00",
+    "cache": "/content/EPolicy/state/cache/99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-005",
+    "active": true
+  },
+  "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3": {
+    "filenames": [
+      "Dummy_EPolicy_06.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_152643",
+        "file": "Dummy_EPolicy_06.pdf",
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "run_id": "RUN_20261112_153634",
+        "file": "Dummy_EPolicy_06.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "Dummy_EPolicy_06.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261112_153848",
+        "file": "Dummy_EPolicy_06.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      },
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_06.pdf",
+        "status": "SKIPPED_DUPLICATE"
+      }
+    ],
+    "processed_at": "2026-11-12T15:29:30.283817+07:00",
+    "cache": "/content/EPolicy/state/cache/2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-006",
+    "active": true
+  },
+  "cdd01f74aab0db464c36a345dbc91123388e3b9aac05c7e99585a1519bd1971a": {
+    "filenames": [
+      "rusak.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261112_153755",
+        "file": "rusak.pdf",
+        "status": "FAILED"
+      }
+    ],
+    "active": false
+  },
+  "8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840": {
+    "filenames": [
+      "Dummy_EPolicy_03.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_03.pdf",
+        "status": "NEEDS_REVIEW"
+      }
+    ],
+    "processed_at": "2026-11-18T10:53:48.059904+07:00",
+    "cache": "/content/EPolicy/state/cache/8761ef85e96e56ab14b9321581c79567a94913543280ab6acb5106df3adae840_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-003",
+    "active": true
+  },
+  "de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11": {
+    "filenames": [
+      "Dummy_EPolicy_07.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_07.pdf",
+        "status": "NEEDS_REVIEW"
+      }
+    ],
+    "processed_at": "2026-11-18T10:54:31.910350+07:00",
+    "cache": "/content/EPolicy/state/cache/de39bc5e28dce8cd24765d01a84a20af7abe86903344c6a959dd03c89ac76e11_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-007",
+    "active": true
+  },
+  "8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc": {
+    "filenames": [
+      "Dummy_EPolicy_08.pdf"
+    ],
+    "runs": [
+      {
+        "run_id": "RUN_20261118_105334",
+        "file": "Dummy_EPolicy_08.pdf",
+        "status": "NEEDS_REVIEW"
+      }
+    ],
+    "processed_at": "2026-11-18T10:55:01.524517+07:00",
+    "cache": "/content/EPolicy/state/cache/8cbcee06bc94f8d23b069ede2f0062aa33699d7de894efa9227df30c74ca3bbc_21393892.json",
+    "status": "NEEDS_REVIEW",
+    "policy_number": "DEMO-EP-008",
+    "active": true
+  }
+}
