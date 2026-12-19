@@ -11,7 +11,7 @@
 
 *Case Study · Operational Excellence Internship · An Insurance Company in Indonesia*
 
-[**Open in Colab**](https://colab.research.google.com/github/USERNAME/REPO-NAME/blob/main/Codes/OCR_EPolicy.ipynb) · [Results](#-run-results) · [How to Run](#-how-to-run) · [Limitations](#-limitations-and-next-steps)
+[**Open in Colab**](https://colab.research.google.com/github/USERNAME/REPO-NAME/blob/main/Codes/OCR_EPolicy.ipynb) · [Results](#-run-results) · [How to Run](#-how-to-run) · [Limitations](#-limitations) · [Next Steps](#-next-steps)
 
 </div>
 
@@ -65,7 +65,7 @@ flowchart LR
 
 ## 📊 Run Results
 
-Run on 5 dummy PDFs (`RUN_20261112_152643`):
+Run on the 5 Train PDFs (`RUN_20261112_152643`):
 
 | Metric | Result |
 |---|---|
@@ -78,6 +78,8 @@ Run on 5 dummy PDFs (`RUN_20261112_152643`):
 | Evidence quotes verified | **312 / 312** |
 | Automated self-checks | **14 / 14 PASS** |
 | API cost | **0** |
+
+> A second run, `RUN_20261118_105334`, processed the 3 holdout PDFs in `Input/Test/` (policies 03, 07, 08) to check the pipeline on policies it had not been developed on. Its files are in `Output/RUN_20261118_105334/`.
 
 ### 🚩 Example flagged findings
 
@@ -118,20 +120,27 @@ All three runs produced output that is **byte-for-byte identical**.
 │   └── OCR_EPolicy.ipynb          # main notebook (run in Google Colab)
 ├── Input/
 │   ├── Train/                     # 5 dummy PDFs used for development
-│   └── Test/                      # holdout PDFs for testing
-├── Output/
-│   └── RUN_20261112_152643/       # run results (8 files + logs)
-│       ├── Clauses.json / .csv
-│       ├── Page_Text.json
-│       ├── Clause_Relationships.json
-│       ├── Rule_Timeline.json
-│       ├── Policy_Summary.md
-│       ├── Processing_Log.csv
-│       ├── Processing_Log_All_Runs.csv
-│       ├── registry.json
-│       └── taxonomy_config.json
-└── docs/
-    └── Notebook_Walkthrough.md    # (optional) cell-by-cell explanation and output guide
+│   │   ├── Dummy_EPolicy_01.pdf
+│   │   ├── Dummy_EPolicy_02.pdf
+│   │   ├── Dummy_EPolicy_04.pdf
+│   │   ├── Dummy_EPolicy_05.pdf
+│   │   └── Dummy_EPolicy_06.pdf
+│   └── Test/                      # 3 holdout PDFs for testing
+│       ├── Dummy_EPolicy_03.pdf
+│       ├── Dummy_EPolicy_07.pdf
+│       └── Dummy_EPolicy_08.pdf
+└── Output/
+    ├── RUN_20261112_152643/       # Train run (policies 01, 02, 04, 05, 06)
+    │   ├── Clause_Relationships.json
+    │   ├── Clauses.json / .csv / .xlsx
+    │   ├── Page_Text.json
+    │   ├── Policy_Summary.md
+    │   ├── Processing_Log.csv / .xlsx
+    │   ├── Processing_Log_All_Runs.csv / .xlsx
+    │   ├── Rule_Timeline.json
+    │   ├── registry.json
+    │   └── taxonomy_config.json
+    └── RUN_20261118_105334/       # Test run (policies 03, 07, 08), same files
 ```
 
 ---
@@ -140,15 +149,17 @@ All three runs produced output that is **byte-for-byte identical**.
 
 | File | Contents | Use it for |
 |---|---|---|
-| `Clauses.json` / `.csv` | One row per clause: ID and EN text, pages, evidence, summary, category, structured facts, review status | **Main result.** Filter `needs_review = true` |
+| `Clauses.json` / `.csv` / `.xlsx` | One row per clause: ID and EN text, pages, evidence, summary, category, structured facts, review status | **Main result.** Filter `needs_review = true` |
 | `Rule_Timeline.json` | Benefit values (annual limit, room, ICU, deductible, co-pay) per period after endorsements | Checking which values apply on a given service date |
 | `Clause_Relationships.json` | Links between clauses (`AMENDS`, `SUBJECT_TO`, `EXCEPTION_TO`, `REFERENCES`) | Tracing endorsement chains and missing references |
 | `Policy_Summary.md` | 200–350 word summary per policy, each line cited as `[clause_id, p. n]` | A quick overview of one policy |
 | `Page_Text.json` | Raw text per page, extraction method, OCR confidence, OCR corrections | Auditing |
-| `Processing_Log.csv` | Per-file status: `SUCCESS` · `NEEDS_REVIEW` · `SKIPPED_DUPLICATE` · `FAILED` | Batch monitoring |
-| `Processing_Log_All_Runs.csv` | Combined log of every run | History |
+| `Processing_Log.csv` / `.xlsx` | Per-file status: `SUCCESS` · `NEEDS_REVIEW` · `SKIPPED_DUPLICATE` · `FAILED` | Batch monitoring |
+| `Processing_Log_All_Runs.csv` / `.xlsx` | Combined log of every run | History |
 | `registry.json` | Document hashes, filenames, run history, active version per policy | Deduplication and versioning |
 | `taxonomy_config.json` | The 8 clause categories and review rules | Configuration |
+
+The `.xlsx` files are Excel versions of the CSVs, handy for opening and filtering directly.
 
 **Suggested reading order for a demo:** `Processing_Log` → `Clauses` (filter for review) → `Rule_Timeline` → `Clause_Relationships` → `Policy_Summary` → `Page_Text` (only when auditing).
 
@@ -188,7 +199,7 @@ Other settings (OCR language, review thresholds, summary length, `run_error_test
 
 ---
 
-## ⚠️ Limitations and Next Steps
+## 🚧 Limitations
 
 Stated openly, since none of these cases appear in the 5 dummy policies.
 
@@ -202,9 +213,47 @@ General limitations: PDF layouts that differ greatly (e.g. no clause headers) ma
 
 ---
 
+## 🔭 Next Steps
+
+*Suggested by users.* The current version is deliberately rule-based, so it is free, reproducible, and easy to audit. The natural next step is a **hybrid approach**: keep the rules as the first pass, and connect **Gemini** only for the cases rules cannot handle.
+
+```mermaid
+flowchart LR
+    A[⚙️ Rule-based extraction] --> B{Rules<br/>confident?}
+    B -- Yes --> E[📦 Output]
+    B -- No or ambiguous --> C[✨ Gemini API]
+    C --> D{Verify:<br/>quote found in page text,<br/>numbers match source}
+    D -- Pass --> E
+    D -- Fail --> F[🚩 Flag for review]
+```
+
+### Where Gemini would help
+
+| Idea | How Gemini helps | Addresses |
+|---|---|---|
+| **Semantic ID vs EN conflicts** | Compares the two versions by meaning when no number, date, or unit differs | Conflicts the rules cannot see today |
+| **Clauses without a printed number, or new layouts** | Suggests clause boundaries, while the rules still assign stable IDs | Limitation 2 |
+| **Better summaries** | Rewrites the extractive summary into clearer text, always keeping exception sentences and the sentence that triggered a review flag | Limitation 3 |
+| **Ambiguous categories** | Breaks ties when keyword scores are equal (`ambiguous_category`) | Fewer manual reviews |
+
+### Guardrails
+
+- **Rules stay primary.** Gemini is only called for flagged or ambiguous cases, so cost and latency stay low.
+- **Same checks apply.** Every Gemini output must pass the existing verification: quotes exist in the page text and numbers exist in the source. Anything that fails is flagged `needs_review`, never silently accepted.
+- **Fully logged.** The processing log already has `model`, `prompt_tokens`, `output_tokens`, and `cost_usd` columns, which are empty today because no API is called.
+- **Off by default.** A config switch (for example `use_gemini = False`) keeps the default run at zero cost and byte-for-byte reproducible.
+- **Data privacy.** Real policies contain personal data. Check the company's data policy before sending them to any external API, and use dummy or approved data only until then.
+
+### How it would connect
+
+1. Create an API key in Google AI Studio.
+2. Store it in **Colab Secrets**, not in the notebook.
+3. Add a small function that is called only when a rule flags a clause as ambiguous, then pass its output through the verification step above.
+
+The three rule-level fixes in [Limitations](#-limitations) stay the first priority, since they are free and need no API.
+
+---
+
 ## 🔒 Data Note
 
 All PDFs in this repository are **dummy documents** (`DEMO-EP-00X`) created for the case study. There is no real customer or policy data.
-
-
-</div>
