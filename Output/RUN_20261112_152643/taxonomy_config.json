@@ -1,0 +1,50 @@
+{
+  "taxonomy": [
+    {
+      "code": "CLAIM",
+      "description": "Prosedur klaim, pemberitahuan, dokumen, dan pembayaran klaim"
+    },
+    {
+      "code": "BENEFIT",
+      "description": "Manfaat, batas pertanggungan, deductible, dan co-payment"
+    },
+    {
+      "code": "EXCLUSION",
+      "description": "Pengecualian, waiting period, dan pembatasan pertanggungan"
+    },
+    {
+      "code": "PREMIUM",
+      "description": "Premi, jatuh tempo, grace period premi, dan pengembalian premi"
+    },
+    {
+      "code": "GENERAL",
+      "description": "Ketentuan umum, komunikasi, bahasa, dan penyelesaian sengketa"
+    },
+    {
+      "code": "DEFINITION",
+      "description": "Definisi istilah polis"
+    },
+    {
+      "code": "TERMINATION",
+      "description": "Berakhirnya polis, pembatalan, dan pemulihan"
+    },
+    {
+      "code": "OTHER",
+      "description": "Klausul yang tidak dapat dipetakan ke kategori di atas"
+    }
+  ],
+  "output_language": "id",
+  "schema_version": "EPOLICY_ASSESSMENT_V2",
+  "review_rules": [
+    "bilingual_conflict",
+    "unclear_text",
+    "missing_language_pair",
+    "unsupported_reference",
+    "missing_attachment",
+    "ambiguous_category"
+  ],
+  "instruction": "Satu primary category dan nol atau lebih secondary categories per logical clause. Threshold review, model, OCR language dan folder harus dapat dikonfigurasi.",
+  "taxonomy_version": "EPOLICY_ASSESSMENT_V2",
+  "clause_granularity": "one parent clause with nested subclauses",
+  "key": null
+}

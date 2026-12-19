@@ -1,0 +1,1704 @@
+[
+  {
+    "policy_number": "DEMO-EP-001",
+    "document_hash": "8886a87bec73de8d24a0e033b30093b2903cb6603f0f2bdfe549d738956d2165",
+    "prevailing_language_clause": "C10",
+    "timeline": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-01-31",
+        "annual_limit_idr": 500000000,
+        "copay_percent": 10.0,
+        "annual_scope": null,
+        "deductible_scope": null,
+        "deductible_period": null,
+        "room_scope": null,
+        "source_clauses": [
+          "C04",
+          "C10"
+        ],
+        "changed_by": null,
+        "pages": [
+          2,
+          4
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 500000000,
+            "values_by_lang": {
+              "id": 500000000,
+              "en": 500000000
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [
+              "per Policy Year"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [],
+            "source_clause": "C04"
+          }
+        ],
+        "changed_parameters": [],
+        "unchanged_parameters": [
+          "annual_limit_idr",
+          "copay_percent"
+        ],
+        "unchanged_statement": [],
+        "needs_review": false
+      },
+      {
+        "start": "2026-02-01",
+        "end": "2026-12-31",
+        "annual_limit_idr": 600000000,
+        "copay_percent": 10.0,
+        "annual_scope": null,
+        "deductible_scope": null,
+        "deductible_period": null,
+        "room_scope": null,
+        "source_clauses": [
+          "C04",
+          "C10",
+          "C12"
+        ],
+        "changed_by": "C12",
+        "pages": [
+          2,
+          4
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 600000000,
+            "values_by_lang": {
+              "id": 600000000,
+              "en": 600000000
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [
+              "per Policy Year"
+            ],
+            "source_clause": "C12"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [],
+            "source_clause": "C04"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr"
+        ],
+        "unchanged_parameters": [
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Co-payment 10% serta syarat lain tetap berlaku."
+        ],
+        "needs_review": false
+      }
+    ]
+  },
+  {
+    "policy_number": "DEMO-EP-002",
+    "document_hash": "e310b37dfae87fc78aaac492764bb3b59801a3919b5bb51a4d6a32d809af2233",
+    "prevailing_language_clause": "C10",
+    "timeline": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-01-31",
+        "annual_limit_idr": 300000000,
+        "copay_percent": 10.0,
+        "annual_scope": null,
+        "deductible_scope": null,
+        "deductible_period": null,
+        "room_scope": null,
+        "source_clauses": [
+          "C04",
+          "C10"
+        ],
+        "changed_by": null,
+        "pages": [
+          2,
+          4
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 300000000,
+            "values_by_lang": {
+              "id": 300000000,
+              "en": 300000000
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [
+              "per Policy Year"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [],
+            "source_clause": "C04"
+          }
+        ],
+        "changed_parameters": [],
+        "unchanged_parameters": [
+          "annual_limit_idr",
+          "copay_percent"
+        ],
+        "unchanged_statement": [],
+        "needs_review": false
+      },
+      {
+        "start": "2026-02-01",
+        "end": "2026-12-31",
+        "annual_limit_idr": 400000000,
+        "copay_percent": 10.0,
+        "annual_scope": null,
+        "deductible_scope": null,
+        "deductible_period": null,
+        "room_scope": null,
+        "source_clauses": [
+          "C04",
+          "C10",
+          "C12"
+        ],
+        "changed_by": "C12",
+        "pages": [
+          2,
+          4
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 400000000,
+            "values_by_lang": {
+              "id": 400000000,
+              "en": 400000000
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [
+              "per Policy Year"
+            ],
+            "source_clause": "C12"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C04",
+            "scope": [],
+            "source_clause": "C04"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr"
+        ],
+        "unchanged_parameters": [
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Co-payment 10% serta syarat lain tetap berlaku."
+        ],
+        "needs_review": false
+      }
+    ]
+  },
+  {
+    "policy_number": "DEMO-EP-004",
+    "document_hash": "104b7f24f9582362cd0764cb0df5cf541a18ca943b6e6725ead7e5d48b4d1f88",
+    "prevailing_language_clause": "C15",
+    "timeline": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "annual_limit_idr": 500000000,
+        "room_limit_idr_per_day": 1500000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 5000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "C04",
+          "C05",
+          "C15"
+        ],
+        "changed_by": null,
+        "pages": [
+          2,
+          5
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 500000000,
+            "values_by_lang": {
+              "id": 500000000,
+              "en": 500000000
+            },
+            "conflict": false,
+            "path": "C04(a)",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 1500000,
+            "values_by_lang": {
+              "id": 1500000,
+              "en": 1500000
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 5000000,
+            "values_by_lang": {
+              "id": 5000000,
+              "en": 5000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [],
+            "source_clause": "C05"
+          }
+        ],
+        "changed_parameters": [],
+        "unchanged_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [],
+        "needs_review": false
+      },
+      {
+        "start": "2026-07-01",
+        "end": "2026-08-31",
+        "annual_limit_idr": 650000000,
+        "room_limit_idr_per_day": 1500000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 5000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "C04",
+          "C05",
+          "C15",
+          "C16"
+        ],
+        "changed_by": "C16",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 650000000,
+            "values_by_lang": {
+              "id": 650000000,
+              "en": 650000000
+            },
+            "conflict": false,
+            "path": "C04(a)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C16"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 1500000,
+            "values_by_lang": {
+              "id": 1500000,
+              "en": 1500000
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 5000000,
+            "values_by_lang": {
+              "id": 5000000,
+              "en": 5000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [],
+            "source_clause": "C05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr"
+        ],
+        "unchanged_parameters": [
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Sublimit kamar, ICU, deductible dan co-payment tidak berubah."
+        ],
+        "needs_review": false
+      },
+      {
+        "start": "2026-09-01",
+        "end": "2026-12-31",
+        "annual_limit_idr": 800000000,
+        "room_limit_idr_per_day": 2000000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 5000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "C04",
+          "C05",
+          "C15",
+          "C17"
+        ],
+        "changed_by": "C17",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 800000000,
+            "values_by_lang": {
+              "id": 800000000,
+              "en": 800000000
+            },
+            "conflict": false,
+            "path": "C04(a)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C17"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C17"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "C04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "C04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "C04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 5000000,
+            "values_by_lang": {
+              "id": 5000000,
+              "en": 5000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "C05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "C05",
+            "scope": [],
+            "source_clause": "C05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day"
+        ],
+        "unchanged_parameters": [
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Batas 30 hari kamar dan seluruh syarat lain tetap berlaku."
+        ],
+        "needs_review": false
+      }
+    ]
+  },
+  {
+    "policy_number": "DEMO-EP-005",
+    "document_hash": "99ed857c4b7a5f87532d595c952bd7aa803d639dc249e163266c846af9e308ef",
+    "prevailing_language_clause": "A15",
+    "timeline": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "annual_limit_idr": 350000000,
+        "room_limit_idr_per_day": 1000000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 2000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 20.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "A04",
+          "A05",
+          "A15"
+        ],
+        "changed_by": null,
+        "pages": [
+          2,
+          5
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 350000000,
+            "values_by_lang": {
+              "id": 350000000,
+              "en": 350000000
+            },
+            "conflict": false,
+            "path": "A04(a)",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 1000000,
+            "values_by_lang": {
+              "id": 1000000,
+              "en": 1000000
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 20.0,
+            "values_by_lang": {
+              "id": 20.0,
+              "en": 20.0
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [],
+            "source_clause": "A05"
+          }
+        ],
+        "changed_parameters": [],
+        "unchanged_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [],
+        "needs_review": false
+      },
+      {
+        "start": "2026-07-01",
+        "end": "2026-08-31",
+        "annual_limit_idr": 450000000,
+        "room_limit_idr_per_day": 1000000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 2000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 20.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "A04",
+          "A05",
+          "A15",
+          "A16"
+        ],
+        "changed_by": "A16",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 450000000,
+            "values_by_lang": {
+              "id": 450000000,
+              "en": 450000000
+            },
+            "conflict": false,
+            "path": "A04(a)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A16"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 1000000,
+            "values_by_lang": {
+              "id": 1000000,
+              "en": 1000000
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 20.0,
+            "values_by_lang": {
+              "id": 20.0,
+              "en": 20.0
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [],
+            "source_clause": "A05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr"
+        ],
+        "unchanged_parameters": [
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Sublimit kamar, ICU, deductible dan co-payment tidak berubah."
+        ],
+        "needs_review": false
+      },
+      {
+        "start": "2026-09-01",
+        "end": "2026-12-31",
+        "annual_limit_idr": 600000000,
+        "room_limit_idr_per_day": 1250000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 2000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 20.0,
+        "annual_scope": "individual",
+        "deductible_scope": "individual",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "A04",
+          "A05",
+          "A15",
+          "A17"
+        ],
+        "changed_by": "A17",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 600000000,
+            "values_by_lang": {
+              "id": 600000000,
+              "en": 600000000
+            },
+            "conflict": false,
+            "path": "A04(a)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A17"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 1250000,
+            "values_by_lang": {
+              "id": 1250000,
+              "en": 1250000
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A17"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "A04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "A04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "A04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per Insured",
+              "per Policy Year"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "A05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 20.0,
+            "values_by_lang": {
+              "id": 20.0,
+              "en": 20.0
+            },
+            "conflict": false,
+            "path": "A05",
+            "scope": [],
+            "source_clause": "A05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day"
+        ],
+        "unchanged_parameters": [
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Batas 30 hari kamar dan seluruh syarat lain tetap berlaku."
+        ],
+        "needs_review": false
+      }
+    ]
+  },
+  {
+    "policy_number": "DEMO-EP-006",
+    "document_hash": "2e26430e351206f54505016cd52e79caede50532e07d29949c2f50f0f5d246b3",
+    "prevailing_language_clause": "K15",
+    "timeline": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "annual_limit_idr": 1000000000,
+        "room_limit_idr_per_day": 2000000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 10000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "family",
+        "deductible_scope": "family",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "K04",
+          "K05",
+          "K15"
+        ],
+        "changed_by": null,
+        "pages": [
+          2,
+          5
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 1000000000,
+            "values_by_lang": {
+              "id": 1000000000,
+              "en": 1000000000
+            },
+            "conflict": false,
+            "path": "K04(a)",
+            "scope": [
+              "per family",
+              "per Policy Year"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 10000000,
+            "values_by_lang": {
+              "id": 10000000,
+              "en": 10000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per family",
+              "per Policy Year"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [],
+            "source_clause": "K05"
+          }
+        ],
+        "changed_parameters": [],
+        "unchanged_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [],
+        "needs_review": false
+      },
+      {
+        "start": "2026-07-01",
+        "end": "2026-08-31",
+        "annual_limit_idr": 1200000000,
+        "room_limit_idr_per_day": 2000000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 10000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "family",
+        "deductible_scope": "family",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "K04",
+          "K05",
+          "K15",
+          "K16"
+        ],
+        "changed_by": "K16",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 1200000000,
+            "values_by_lang": {
+              "id": 1200000000,
+              "en": 1200000000
+            },
+            "conflict": false,
+            "path": "K04(a)",
+            "scope": [
+              "per Policy Year",
+              "per family"
+            ],
+            "source_clause": "K16"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 10000000,
+            "values_by_lang": {
+              "id": 10000000,
+              "en": 10000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per family",
+              "per Policy Year"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [],
+            "source_clause": "K05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr"
+        ],
+        "unchanged_parameters": [
+          "room_limit_idr_per_day",
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Sublimit kamar, ICU, deductible dan co-payment tidak berubah."
+        ],
+        "needs_review": false
+      },
+      {
+        "start": "2026-09-01",
+        "end": "2026-12-31",
+        "annual_limit_idr": 1500000000,
+        "room_limit_idr_per_day": 2500000,
+        "room_max_days_per_year_per_insured": 30,
+        "icu_limit_idr_per_day_per_insured": 3000000,
+        "icu_max_days_per_year_per_insured": 10,
+        "deductible_idr": 10000000,
+        "copay_cap_idr_per_episode": 2000000,
+        "copay_percent": 10.0,
+        "annual_scope": "family",
+        "deductible_scope": "family",
+        "deductible_period": "Policy Year",
+        "room_scope": "per Insured",
+        "source_clauses": [
+          "K04",
+          "K05",
+          "K15",
+          "K17"
+        ],
+        "changed_by": "K17",
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "parameters": [
+          {
+            "parameter": "annual_limit_idr",
+            "value": 1500000000,
+            "values_by_lang": {
+              "id": 1500000000,
+              "en": 1500000000
+            },
+            "conflict": false,
+            "path": "K04(a)",
+            "scope": [
+              "per Policy Year",
+              "per family"
+            ],
+            "source_clause": "K17"
+          },
+          {
+            "parameter": "room_limit_idr_per_day",
+            "value": 2500000,
+            "values_by_lang": {
+              "id": 2500000,
+              "en": 2500000
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K17"
+          },
+          {
+            "parameter": "room_max_days_per_year_per_insured",
+            "value": 30,
+            "values_by_lang": {
+              "id": 30,
+              "en": 30
+            },
+            "conflict": false,
+            "path": "K04(b)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_limit_idr_per_day_per_insured",
+            "value": 3000000,
+            "values_by_lang": {
+              "id": 3000000,
+              "en": 3000000
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per day",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "icu_max_days_per_year_per_insured",
+            "value": 10,
+            "values_by_lang": {
+              "id": 10,
+              "en": 10
+            },
+            "conflict": false,
+            "path": "K04(c)",
+            "scope": [
+              "per Policy Year",
+              "per Insured"
+            ],
+            "source_clause": "K04"
+          },
+          {
+            "parameter": "deductible_idr",
+            "value": 10000000,
+            "values_by_lang": {
+              "id": 10000000,
+              "en": 10000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per family",
+              "per Policy Year"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_cap_idr_per_episode",
+            "value": 2000000,
+            "values_by_lang": {
+              "id": 2000000,
+              "en": 2000000
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [
+              "per episode"
+            ],
+            "source_clause": "K05"
+          },
+          {
+            "parameter": "copay_percent",
+            "value": 10.0,
+            "values_by_lang": {
+              "id": 10.0,
+              "en": 10.0
+            },
+            "conflict": false,
+            "path": "K05",
+            "scope": [],
+            "source_clause": "K05"
+          }
+        ],
+        "changed_parameters": [
+          "annual_limit_idr",
+          "room_limit_idr_per_day"
+        ],
+        "unchanged_parameters": [
+          "room_max_days_per_year_per_insured",
+          "icu_limit_idr_per_day_per_insured",
+          "icu_max_days_per_year_per_insured",
+          "deductible_idr",
+          "copay_cap_idr_per_episode",
+          "copay_percent"
+        ],
+        "unchanged_statement": [
+          "Batas 30 hari kamar dan seluruh syarat lain tetap berlaku."
+        ],
+        "needs_review": false
+      }
+    ]
+  }
+]
