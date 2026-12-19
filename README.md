@@ -11,7 +11,7 @@
 
 *Case Study · Operational Excellence Internship · An Insurance Company in Indonesia*
 
-[**Open in Colab**](https://colab.research.google.com/github/USERNAME/REPO-NAME/blob/main/Codes/OCR_EPolicy.ipynb) · [Results](#-run-results) · [How to Run](#-how-to-run) · [Limitations](#-limitations) · [Next Steps](#-next-steps)
+[**Codes**]([https://colab.research.google.com/github/USERNAME/REPO-NAME/blob/main/Codes/OCR_EPolicy.ipynb](https://github.com/najwaputrif/epolicy-ocr-pipeline/blob/main/Codes/OCR_EPolicy.ipynb)) · [Results](#-run-results) · [How to Run](#-how-to-run) · [Limitations](#-limitations) · [Next Steps](#-next-steps)
 
 </div>
 
